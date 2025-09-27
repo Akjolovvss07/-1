@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Моя визитка</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Roboto", sans-serif;
+        background-color: #f0f2f5;
+        color: #333;
+        margin: 0;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .card {
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+        max-width: 450px;
+        text-align: center;
+      }
+
+      h1 {
+        color: #2c3e50;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+
+      p {
+        line-height: 1.6;
+        margin-bottom: 20px;
+        font-weight: 400;
+      }
+
+      img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid #3498db;
+        margin-bottom: 20px;
+      }
+
+      .links {
+        margin-top: 25px;
+      }
+
+      .links a {
+        display: inline-block;
+        margin: 0 10px;
+        color: #3498db;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .links a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Акжолов Жанарбек</h1>
+      <p>
+        Привет! Меня зовут Жанарбек. Я начинающий веб-разработчик и увлекаюсь
+        созданием сайтов.
+      </p>
+      <img
+        src="https://masterpiecer-images.s3.yandex.net/d023ece1a4f811ee9574be4f0f61c502:upscaled"
+        alt="Мое фото"
+      />
+
+      <div class="links">
+        <a href="https://github.com/ваш-аккаунт">GitHub</a>
+        <a href="https://vk.com/ваш-аккаунт">ВКонтакте</a>
+        <a href="mailto:ваш-email@example.com">Email</a>
+      </div>
+    </div>
+  </body>
+</html>
